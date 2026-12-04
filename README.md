@@ -18,9 +18,9 @@ Make these changes wherever the domain's DNS is managed (right now that's Square
 Squarespace forms stop working once the site leaves Squarespace. To keep the form:
 1. Create a free form at formspree.io using the email address you want inquiries sent to.
 2. Copy the form ID (the part after `/f/`).
-3. In `contact/index.html`, replace `YOUR_FORM_ID` with that ID.
+3. In `contact.html`, replace `YOUR_FORM_ID` with that ID.
 
 Until you do this, the form tells visitors to call (226) 280-3633.
 
 ## Editing
-Each page is one file: `index.html`, `demolition-services/index.html`, and so on. You can edit text right on GitHub (open the file and click the pencil icon). Photos are in `assets/img/`, and the gallery photos are in `assets/img/gallery/`.
+Each page is one file: `index.html`, `demolition-services.html`, and so on. You can edit text right on GitHub (open the file and click the pencil icon). Photos are in `assets/img/`, and the gallery photos are in `assets/img/gallery/`.
